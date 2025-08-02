@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+
+    <div class="image-container">
+        <div class="inside-image-containeer">
+            <h1>Web Cloud AI</h1>
+        </div>
+        <img src="images/side-image.jpg" alt="Side image of a church">
+        <p>Photo by <a href="https://unsplash.com/photos/a-chapel-sits-atop-a-grassy-hill-at-dusk-8IbeGOj9AGA">Kevin Mueller</a> on <a href="https://unsplash.com">Unsplash</a></p>
+    </div>
+
+    <div class="content-container">
+        <h2>Sign up for our Web Cloud AI and replace all your web cloud developers with Artificial Inteligence.</h2>
+
+        <form action="index.html">
+            <h1>Sign up</h1>
+            <p id="required-text">Fields marked with * are required</p>
+            <div class="sign-up-columns">
+                <div class="column-one">
+                    <label for="first-name">First Name *</label>
+                    <input type="text" name="first-name" id="first-name" required>
+
+                    <label for="email">Email *
+                        <span class="emailSpan">❌ Enter a valid Email using "@"</span>
+                    </label>
+                    <input type="email" name="email" id="email" required>
+
+                    <label for="password">Password *</label>
+                    <input type="password" name="password" id="password" required>
+                </div>
+
+                <div class="column-two">
+                    <label for="last-name">Last Name</label>
+                    <input type="text" name="last-name" id="last-name">
+
+                    <label for="tel-number">Phone</label>
+                    <input type="tel" name="tel-number" id="tel-number">
+
+                    <label for="conf-password">Confirm Password *</label>
+                    <input type="password" name="conf-password" id="conf-password">
+                </div>
+            </div>
+
+            <ul> Password has:
+                <li>8+ characters</li>
+                <li>1 Capital letter</li>
+                <li>1 small letter</li>
+                <li>1 number</li>
+                <li>1 symbol</li>
+                <li>matches confirmed password</li>
+            </ul>
+
+            <button>Sign up</button>
+            
+        </form>
+    </div>
+</body>
+</html>
