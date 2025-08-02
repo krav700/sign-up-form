@@ -131,7 +131,10 @@ input {
     gap: 5rem;
 }
 
-input[type="email"]:user-invalid {
+input[type="email"]:user-invalid, 
+input[type="password"]:user-invalid,
+input:user-invalid  
+{
     border: 1px solid red;
 }
 

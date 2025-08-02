@@ -6,6 +6,7 @@ const passwordInput = document.querySelector('#password');
 const confPassInput = document.querySelector('#conf-password');
 
 const passList = document.querySelector("ul");
+const liArray = document.querySelectorAll("li");
 
 //Regex
 const capitalRegEx = /[A-Z]/;
@@ -49,6 +50,14 @@ passwordInput.addEventListener("keyup", () => {
     if (!(passwordInput.value.match(symbolRegEx))) {
         passList.children[4].style.color = "var(--text-color)";
     }
+
+    for (let i = 0; i < liArray.length; i++) {
+        if (liArray[i].style.color != "yellowgreen") {
+            passwordInput.style.border = "1px solid red";
+            break;
+        }
+        passwordInput.style.border = "1px solid var(--text-color)";
+    }
 });
 
 confPassInput.addEventListener("keyup", () => {
@@ -58,6 +67,21 @@ confPassInput.addEventListener("keyup", () => {
 
     if (!(confPassInput.value == passwordInput.value)) {
         passList.lastElementChild.style.color = "var(--text-color)";
+    }
+    
+    if (passList.lastElementChild.style.color != "yellowgreen") {
+        confPassInput.style.border = "1px solid red";
+    }
+    if (passList.lastElementChild.style.color == "yellowgreen") {
+        confPassInput.style.border = "1px solid var(--text-color)";
+    }
+
+    for (let i = 0; i < liArray.length; i++) {
+        if (liArray[i].style.color != "yellowgreen") {
+            passwordInput.style.border = "1px solid red";
+            break;
+        }
+        passwordInput.style.border = "1px solid var(--text-color)";
     }
 });
 
